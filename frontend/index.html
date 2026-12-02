@@ -13,56 +13,87 @@
     <title>SHALOM</title>
 
     <link rel="icon" href="assets/icons/cruz.jpeg">
-    <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+        <div class="conteinner-cabecalho">
+        <p class="cabecalho">
+            SHALOM.<br> Um cantinho para Deus
+        <p class="nav-pag">
+        <a href="">Devocional diário</a>
+        <a href="">Estudos bíblicos</a>
+        <a href="">Adoração</a>
+        <p class="msg-paz">
+            A paz esteja contigo sempre.
+        </p>
+            <button class="button-perfil">user</button>
+        </div>
+        <p class="linha">___________________________________________________________________________________________________________________________________________________________________________________________</p>
+        <div class="eslogan">
+            <h1 class="eslogan-titulo">SHALOM.</h1>
+             <p>A Palavra que transforma. A paz que permanece.</p>
+        </div>
+        <hr>
+        <div class="conteinner-devocional">
+            <p class="v-dia">Versículo do dia</p>
+            <p>“Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.”</p>
+            <p class="ref-versiculo">João 3:16</p>
+            <button class="button-versiculo">&#128256;Novo Versículo</button>
+            <div class="conteinner-devocional">
+            <button class="save-versiculo">Salvar</button>
+            <button class="share-versiculo">part</button>
+            </div>
+        </div>
+       
 
-    <header>
-        <h1>PALAVRA DE DEUS</h1>
-         <button onclick="gerarVersiculo()" class="bt"><div class="setas">Novo Versiculo</div></button>
+<!-- CHATBOT EBEN -->
+<section class="chat">
 
+    <!-- Cabeçalho -->
+    <header class="chat-header">
+        <div class="eben-avatar">📖</div>
+
+        <div class="eben-info">
+            <h2>Eben</h2>
+            <span>Seu companheiro de estudo bíblico</span>
+        </div>
     </header>
 
-    <main>
-
-        <p class="titulo-versiculo">
-            Versículo do dia
-        </p>
-
-        <section class="conteudo">
-
-            <div class="texto">
-
-                <!-- Mensagem que será alterada -->
-                <p class="mensagem"></p>
-
-                <p class="musica">
-                    Música para meditar
-                </p>
-
-                <audio controls>
-                    <source src="assets/audio/a_ele_e_a_gloria.mp3"
-                            type="audio/mp3">
-
-                    O seu navegador não suporta áudio.
-                </audio>
-
-            </div>
-
-            <div class="imagem">
-
-                <img src="assets/images/cruz.jpeg"
-                     alt="Cruz cristã">
-
-            </div>
-
-        </section>
-
+    <!-- Área das mensagens -->
+    <main id="mensagens" class="chat-mensagens">
+        <!-- As mensagens serão adicionadas pelo JavaScript -->
     </main>
 
-    <script src="script.js"></script>
+    <!-- Campo de escrita -->
+    <form id="chat-form" class="chat-form">
 
+        <textarea
+            id="mensagem"
+            name="mensagem"
+            placeholder="Escreva uma mensagem..."
+            rows="1"
+            required
+        ></textarea>
+
+        <button type="submit" aria-label="Enviar mensagem">
+            ➤
+        </button>
+
+    </form>
+
+</section>
+<script src="js/chatbot.js"></script>     
+        <p class="linha">______________________________________________________________________________________________________________________________________________________________________________________</p>
+        <div class="rodape">
+            <h1>SHALOM.</h1>
+            <p >Plantado no mundo. Grescendo na graça.</p>
+            <p id="copy">&copy; 2023 SHALOM. Feito com fé, para o dia a dia.</p>
+        </div>
+
+    </div>
+
+</div>
 </body>
 
 </html>

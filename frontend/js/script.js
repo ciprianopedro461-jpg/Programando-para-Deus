@@ -1,4 +1,4 @@
-const p = document.querySelector(".mensagem");
+ const p = document.querySelector(".mensagem");
         const mensagens = [
             "Porque sou eu que conheço os planos que tenho para vocês,diz o Senhor, planos de fazê-los prosperar e não de causar dano, planos de dar a vocês esperança e um futuro. Jeremias 29:11",
             "E o meu Deus suprirá todas as necessidades de vocês, de acordo com as suas gloriosas riquezas em Cristo Jesus. Filipenses 4:19",
